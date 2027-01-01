@@ -31,6 +31,14 @@ Open [127.0.0.1:6214](http://127.0.0.1:6214) in two different browser profiles. 
 
 [Sign-in](docs/images/accounts.png) · [Paused edits](docs/images/pending.png) · [Activity](docs/images/log.png) · [Mobile](docs/images/mobile.png)
 
+## Engineering walkthrough
+
+![What happens after a lost reply?](docs/decision.en.svg)
+
+Interrupt a connection after an edit is committed. The client retains the operation ID until confirmation. The board can recognize a repeat and return the earlier result. Reconnection requests missed events or a fresh snapshot.
+
+[Reproduce the checks](docs/evidence.md) · [Study guide](docs/study.md) · [AI assistance](docs/AI-ASSISTANCE.md)
+
 ## Architecture
 
 ```mermaid

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 494" width="1120" height="494" role="img" aria-labelledby="caption detail" xml:lang="en">
+<title id="caption">PulseBoard · What happens after a lost reply?</title>
+<desc id="detail">Interrupt a connection after an edit is committed. The client retains the operation ID until confirmation. The board can recognize a repeat and return the earlier result. Reconnection requests missed events or a fresh snapshot.</desc>
+<rect width="1120" height="494" rx="24" fill="#faf9f4"/>
+<circle cx="49" cy="45" r="5.5" fill="#db5829"/>
+<text x="66" y="51" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="16" text-anchor="start" letter-spacing="1.4" data-limit="390">PULSEBOARD</text>
+<text x="1080" y="51" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="end" letter-spacing="1.4" data-limit="350">ARCHITECTURE    /    04</text>
+<path d="M40 75H1080" stroke="#C6D7CF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="132" fill="#133d34" font-family="Georgia,serif" font-weight="500" font-size="42" text-anchor="start" letter-spacing="-0.9" data-limit="875">What happens after a lost reply?</text>
+<path d="M917 94H1080" stroke="#b5c8bf" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="924" cy="94" r="4.5" fill="#2848A4"/>
+<circle cx="961" cy="94" r="4.5" fill="#2848A4"/>
+<circle cx="998" cy="94" r="4.5" fill="#cc6033"/>
+<circle cx="1035" cy="94" r="4.5" fill="#2848A4"/>
+<circle cx="1072" cy="94" r="4.5" fill="#2848A4"/>
+<path d="M917 112H1080" stroke="#b5c8bf" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="924" cy="112" r="4.5" fill="#2848A4"/>
+<circle cx="961" cy="112" r="4.5" fill="#2848A4"/>
+<circle cx="1002" cy="112" r="4.5" fill="#cc6033"/>
+<circle cx="1035" cy="112" r="4.5" fill="#2848A4"/>
+<circle cx="1072" cy="112" r="4.5" fill="#2848A4"/>
+<path d="M917 130H1080" stroke="#b5c8bf" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="924" cy="130" r="4.5" fill="#2848A4"/>
+<circle cx="961" cy="130" r="4.5" fill="#2848A4"/>
+<circle cx="998" cy="130" r="4.5" fill="#cc6033"/>
+<circle cx="1035" cy="130" r="4.5" fill="#2848A4"/>
+<circle cx="1072" cy="130" r="4.5" fill="#2848A4"/>
+<rect x="40" y="174" width="227" height="128" rx="14" fill="#133d34"/>
+<text x="57" y="203" fill="#eac392" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">01</text>
+<text x="57" y="243" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">Svelte</text>
+<text x="57" y="274" fill="#e3efe5" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Keep operation ID</text>
+<path d="M277 238h23m-8-8 8 8-8 8" stroke="#2848A4" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="311" y="174" width="227" height="128" rx="14" fill="#e6eee8"/>
+<text x="328" y="203" fill="#2848A4" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">02</text>
+<text x="328" y="243" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">WebSocket</text>
+<text x="328" y="274" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Check membership</text>
+<path d="M548 238h23m-8-8 8 8-8 8" stroke="#2848A4" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="582" y="174" width="227" height="128" rx="14" fill="#e6eee8"/>
+<text x="599" y="203" fill="#2848A4" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">03</text>
+<text x="599" y="243" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">Board object</text>
+<text x="599" y="274" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Commit in order</text>
+<path d="M819 238h23m-8-8 8 8-8 8" stroke="#2848A4" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="853" y="174" width="227" height="128" rx="14" fill="#e6eee8"/>
+<text x="870" y="203" fill="#2848A4" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" text-anchor="start" letter-spacing="1" data-limit="60">04</text>
+<text x="870" y="243" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="21" text-anchor="start" letter-spacing="-0.28" data-limit="195">Reconnect</text>
+<text x="870" y="274" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="17.7" text-anchor="start" letter-spacing="0" data-limit="195">Replay or refresh</text>
+<path d="M40 337H1080" stroke="#c4d4ca" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="377" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="start" letter-spacing="1" data-limit="201">LOCAL CHECK</text>
+<text x="40" y="413" fill="#2848A4" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" text-anchor="start" letter-spacing="0" data-limit="234">1,260 writes</text>
+<text x="287" y="413" fill="#2848A4" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" text-anchor="start" letter-spacing="0" data-limit="249">50 replays</text>
+<text x="1080" y="410" fill="#3e6056" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="14.8" text-anchor="end" letter-spacing="1.4" data-limit="380">SYNTHETIC DATA</text>
+<text x="40" y="458" fill="#133d34" font-family="Arial,Helvetica,sans-serif" font-weight="400" font-size="19.5" text-anchor="start" letter-spacing="0" data-limit="1037">Every client reached the same board state in the local test.</text>
+</svg>

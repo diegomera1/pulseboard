@@ -24,3 +24,11 @@ Los datos continúan en el almacenamiento local de Wrangler al reiniciar. La pre
 `npm run e2e` verifica la aplicación y `npm run bench` repite el ensayo de 10 y 50 conexiones locales. Las métricas no representan una red distribuida real.
 
 [Resultados](docs/evidence.md) · [Protocolo](docs/protocol.md) · [Entrevista](docs/study.md) · [Participación de IA](docs/AI-ASSISTANCE.md)
+
+## Recorrido técnico
+
+![¿Qué ocurre si se pierde el acuse?](docs/decision.es.svg)
+
+Interrumpe la conexión después de guardar un cambio. El cliente conserva el identificador de la operación hasta recibir el acuse. El tablero reconoce un reenvío y recupera el resultado anterior. Al reconectar se solicitan los eventos que faltan o una copia completa.
+
+[Pruebas y resultados](docs/evidence.md) · [Guía de estudio](docs/study.md) · [Asistencia de IA](docs/AI-ASSISTANCE.md)
