@@ -29,6 +29,7 @@
     "shared",
     "tests",
     "e2e",
-    "*.ts"
+    "*.ts",
+    "scripts/*.ts"
   ]
 }
