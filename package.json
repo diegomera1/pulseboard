@@ -1,0 +1,48 @@
+{
+  "name": "pulseboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.15 <25"
+  },
+  "scripts": {
+    "setup": "node scripts/local.mjs setup",
+    "dev": "node scripts/local.mjs dev",
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json",
+    "build": "npm run typecheck && vite build",
+    "test": "vitest run",
+    "lint": "biome check src worker shared tests e2e scripts *.ts && prettier --check \"src/**/*.svelte\"",
+    "format": "biome check --write src worker shared tests e2e scripts *.ts && prettier --write \"src/**/*.svelte\"",
+    "e2e": "npm run build && playwright test",
+    "bench": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "hono": "5.0.7",
+    "zod": "4.6.7",
+    "svelte": "5.64.0",
+    "@lucide/svelte": "1.98.0",
+    "@fontsource-variable/space-grotesk": "6.0.2",
+    "@fontsource-variable/inter": "6.0.2"
+  },
+  "overrides": {
+    "ws@8.23.1": "8.23.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "@types/node": "^24.0.0",
+    "typescript": "~6.0.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2",
+    "@cloudflare/workers-types": "5.20261229.1",
+    "wrangler": "4.177.0",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte-check": "4.8.2",
+    "ws": "8.23.4",
+    "@types/ws": "8.18.2"
+  }
+}
