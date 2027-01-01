@@ -1,0 +1,53 @@
+{
+  "started_at": "2027-01-01T01:42:11.217Z",
+  "environment": {
+    "system": "darwin",
+    "arch": "arm64",
+    "cpus": 10,
+    "node": "v24.22.3",
+    "runtime": "Wrangler local, one durable object per trial, loopback",
+    "sampling": "closed loop, 3 ms client polling, 5 rounds, no cross-region transport"
+  },
+  "trials": [
+    {
+      "board": "studio",
+      "clients": 10,
+      "personas": 3,
+      "unique_writes": 42,
+      "repeated_commands": 5,
+      "extra_writes": 0,
+      "disconnected": 2,
+      "sync_delta": 2,
+      "sync_snapshot": 0,
+      "ack_p50_ms": 6.37,
+      "ack_p95_ms": 12.4,
+      "ack_max_ms": 13.26,
+      "write_phase_ms": 53.45,
+      "writes_per_second": 785.78,
+      "reconnect_to_convergence_ms": 13.32,
+      "converged_clients": 10,
+      "projection_max_seq": 42,
+      "errors": 0
+    },
+    {
+      "board": "festival",
+      "clients": 50,
+      "personas": 3,
+      "unique_writes": 210,
+      "repeated_commands": 5,
+      "extra_writes": 0,
+      "disconnected": 10,
+      "sync_delta": 0,
+      "sync_snapshot": 10,
+      "ack_p50_ms": 41.71,
+      "ack_p95_ms": 85,
+      "ack_max_ms": 115,
+      "write_phase_ms": 432.64,
+      "writes_per_second": 485.39,
+      "reconnect_to_convergence_ms": 44.38,
+      "converged_clients": 50,
+      "projection_max_seq": 210,
+      "errors": 0
+    }
+  ]
+}
