@@ -9,11 +9,11 @@
   "scripts": {
     "setup": "node scripts/local.mjs setup",
     "dev": "node scripts/local.mjs dev",
-    "typecheck": "svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json",
+    "typecheck": "svelte-check --fail-on-warnings --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json",
     "build": "npm run typecheck && vite build",
     "test": "vitest run",
-    "lint": "biome check src worker shared tests e2e scripts *.ts && prettier --check \"src/**/*.svelte\"",
-    "format": "biome check --write src worker shared tests e2e scripts *.ts && prettier --write \"src/**/*.svelte\"",
+    "lint": "biome check src/*.ts src/*.css worker shared tests e2e scripts *.ts && prettier --check \"src/**/*.svelte\"",
+    "format": "biome check --write src/*.ts src/*.css worker shared tests e2e scripts *.ts && prettier --write \"src/**/*.svelte\"",
     "e2e": "npm run build && playwright test",
     "bench": "node scripts/benchmark.ts"
   },
