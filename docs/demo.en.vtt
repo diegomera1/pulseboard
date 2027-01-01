@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.980
+Join a live production board as Ivy, the owner. A second browser will join as Luca.
+
+00:00:02.980 --> 00:00:06.760
+Both browsers share one ordered event stream. A Durable Object owns this board.
+
+00:00:06.760 --> 00:00:13.420
+Pause the first connection. The next edit stays in this browser tab.
+
+00:00:13.420 --> 00:00:16.100
+Luca saves a competing edit in the second browser. Ivy now reconnects.
+
+00:00:16.100 --> 00:00:20.680
+The server rejects the stale version. Ivy can compare both edits before applying either.
+
+00:00:20.680 --> 00:00:24.080
+Both clients now show the same revised title. The change is committed once.
+
+00:00:24.080 --> 00:00:29.560
+Luca moves the card. Watch the change arrive live in Ivy’s first column.
+
+00:00:29.560 --> 00:00:35.220
+A queue projects ordered activity into D1. Each event has a distinct sequence number.
+
+00:00:35.220 --> 00:00:38.840
+The owner exports a versioned snapshot through the private R2 binding.
+

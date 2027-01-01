@@ -2,6 +2,8 @@
 
 **En desarrollo** · [English](README.md)
 
+[Ver la demo local · 39 s](docs/demo.mp4) · [Subtítulos en español](docs/demo.es.vtt) · [English captions](docs/demo.en.vtt)
+
 Panel de operaciones en tiempo real para equipos de producción ficticios. Cada tablero conserva su secuencia de cambios. Una tarjeta editada al mismo tiempo por dos operadores requiere resolver el conflicto.
 
 ![Operación de estudio](docs/images/board.png)

@@ -2,6 +2,8 @@
 
 **In development** · Local multi-client demo · [Español](README.es.md)
 
+[Watch the local demo · 39 s](docs/demo.mp4) · [English captions](docs/demo.en.vtt) · [Subtítulos en español](docs/demo.es.vtt)
+
 Live production crews need to know whether a change was saved, superseded or still waiting in a disconnected tab. PulseBoard keeps one ordered stream per board, shows presence and makes competing changes explicit.
 
 ![Live production crew, four workflow stages and connected operators](docs/images/board.png)

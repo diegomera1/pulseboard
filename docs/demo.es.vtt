@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.980
+Ivy abre el tablero de producción. Luca se conecta desde otro navegador.
+
+00:00:02.980 --> 00:00:06.760
+Un Durable Object mantiene una secuencia ordenada de eventos para ambos navegadores.
+
+00:00:06.760 --> 00:00:13.420
+La primera sesión se desconecta. La siguiente edición queda en la pestaña.
+
+00:00:13.420 --> 00:00:16.100
+Luca guarda un cambio que compite con el de Ivy. Ivy vuelve a conectarse.
+
+00:00:16.100 --> 00:00:20.680
+El servidor rechaza la versión antigua. Ivy compara las dos ediciones antes de elegir.
+
+00:00:20.680 --> 00:00:24.080
+Ambos clientes muestran el título revisado. El cambio se registra una vez.
+
+00:00:24.080 --> 00:00:29.560
+Luca mueve la tarjeta. La primera columna de Ivy refleja el cambio en tiempo real.
+
+00:00:29.560 --> 00:00:35.220
+Una cola proyecta la actividad en D1. Cada evento tiene un número de secuencia propio.
+
+00:00:35.220 --> 00:00:38.840
+La propietaria exporta una copia con versión mediante una conexión privada a R2.
+
